@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portofolio · CV & Sertifikat — Zahra Maharani</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="ready">
+
+<header id="header">
+  <a href="index.html" class="logo">Zahra<span>.</span></a>
+  <nav id="nav">
+    <a href="index.html#home">Home</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#skills">Skills</a>
+    <a href="portfolio.html" class="active">Portfolio</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+  <div class="actions">
+    <a href="index.html#contact" class="btn primary small">Let's Talk</a>
+    <button class="icon-btn" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main>
+  <section id="top" class="page-hero">
+    <p class="badge enter" style="--d:.05s"><b></b> Dokumen &amp; Kredensial · ATLM</p>
+    <h1 class="enter" style="--d:.15s">Portofolio<br><em>CV &amp; Sertifikat</em></h1>
+    <p class="lead enter" style="--d:.25s">Ringkasan riwayat profesional, pratinjau Curriculum Vitae lengkap, serta daftar sertifikat dan pelatihan Zahra Maharani yang dapat dilihat dan diunduh.</p>
+    <div class="cta enter" style="--d:.35s">
+      <a href="#cv" class="btn primary">Lihat CV ↓</a>
+      <a href="#sertifikat" class="btn ghost">Daftar Sertifikat</a>
+      <a href="index.html" class="btn ghost">← Beranda</a>
+    </div>
+  </section>
+
+  <section id="cv" class="cv-section">
+    <h2 class="reveal">Curriculum Vitae</h2>
+    <p class="sub reveal">Pratinjau langsung berkas CV terbaru — buka penuh atau unduh dalam format PDF.</p>
+
+    <div class="cv-shell reveal">
+      <div class="cv-bar">
+        <div class="cv-file">
+          <span class="cv-icon" aria-hidden="true">📄</span>
+          <div>
+            <strong>CV-ATLM_Zahra Maharani.pdf</strong>
+            <small>Dokumen PDF · 3 halaman · 116 KB</small>
+          </div>
+        </div>
+        <div class="cv-btns">
+          <a class="btn ghost small" href="assets/dokumen/CV-ATLM_Zahra%20Maharani.pdf" target="_blank" rel="noopener">↗ Buka Tab Baru</a>
+          <a class="btn primary small" href="assets/dokumen/CV-ATLM_Zahra%20Maharani.pdf" download="CV-ATLM_Zahra Maharani.pdf">⤓ Unduh CV</a>
+        </div>
+      </div>
+
+      <div class="cv-viewer">
+        <iframe
+          class="cv-frame"
+          src="assets/dokumen/CV-ATLM_Zahra%20Maharani.pdf#view=FitH"
+          title="Curriculum Vitae Zahra Maharani"
+          loading="lazy">
+        </iframe>
+        <p class="cv-fallback">Jika pratinjau PDF tidak tampil di perangkat Anda, <a href="assets/dokumen/CV-ATLM_Zahra%20Maharani.pdf" target="_blank" rel="noopener">buka di tab baru</a> atau <a href="assets/dokumen/CV-ATLM_Zahra%20Maharani.pdf" download="CV-ATLM_Zahra Maharani.pdf">unduh langsung</a>.</p>
+      </div>
+    </div>
+
+    <div class="cv-highlights">
+      <article class="cv-mini reveal">
+        <h3>🎓 Pendidikan</h3>
+        <ul>
+          <li>
+            <b>Poltekkes Kemenkes Jakarta III</b>
+            D IV Teknologi Laboratorium Medis (2019–2023)
+          </li>
+          <li>
+            <b>IPK 3.68 / 4.00 · Cumlaude</b>
+            Skripsi terkait asosiasi keparahan pasien COVID-19 dengan AST &amp; ALT pada komorbid DM Tipe 2.
+          </li>
+        </ul>
+      </article>
+
+      <article class="cv-mini reveal">
+        <h3>💼 Pengalaman Kerja</h3>
+        <ul>
+          <li><b>Klinik Utama Fenta Medica</b>ATLM · Jun 2026 – Des 2026</li>
+          <li><b>Puskesmas Tanjung Rejo (Kemenkes RI)</b>ATLM Penugasan Khusus · Mei 2024 – Apr 2026</li>
+          <li><b>Medipath Biosains</b>Marketing Executive · Des 2023 – Feb 2024</li>
+          <li><b>Klinik Arina Medika &amp; Swabber</b>Freelancer · 2021 – 2023</li>
+        </ul>
+      </article>
+
+      <article class="cv-mini reveal">
+        <h3>🏥 Praktik &amp; Organisasi</h3>
+        <ul>
+          <li><b>PKL RSUD Tarakan, Jakarta Pusat</b>Oktober – Desember 2022</li>
+          <li><b>PKMD Puskesmas Kec. Jatinegara</b>Januari 2023</li>
+          <li><b>HMJ Teknologi Laboratorium Medis</b>Koordinator Pengabmas (2021)</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="sertifikat" class="cert-section">
+    <h2 class="reveal">Sertifikat &amp; Pelatihan</h2>
+    <p class="sub reveal">Sertifikat pengabdian dan pelatihan yang dapat dilihat dan diunduh.</p>
+
+    <div class="cert-toolbar reveal">
+      <div class="filters" id="certFilters">
+        <button class="on" data-f="all">Semua</button>
+        <button data-f="Pengabdian">Pengabdian</button>
+        <button data-f="Pelatihan">Pelatihan</button>
+      </div>
+      <input type="search" id="certSearch" class="cert-search" placeholder="Cari sertifikat…" aria-label="Cari sertifikat">
+    </div>
+
+    <div class="cert-grid" id="certGrid"></div>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> Zahra Maharani</footer>
+
+<div class="scroll-btns">
+  <button class="icon-btn" id="toTop" aria-label="Kembali ke atas">↑</button>
+</div>
+
+<dialog id="certModal" class="preview-dialog" aria-labelledby="previewTitle">
+  <div class="preview-head">
+    <div>
+      <h3 id="previewTitle"></h3>
+      <small id="previewMeta"></small>
+    </div>
+    <button type="button" class="icon-btn preview-close" id="closePreview" aria-label="Tutup pratinjau">✕</button>
+  </div>
+  <div class="preview-body" id="previewBody"></div>
+  <div class="preview-foot">
+    <button type="button" class="btn ghost small" id="closePreviewBtn">Tutup</button>
+    <div class="cv-btns">
+      <a class="btn ghost small" id="previewOpen" target="_blank" rel="noopener">↗ Tab Baru</a>
+      <a class="btn primary small" id="previewDownload" download>⤓ Unduh</a>
+    </div>
+  </div>
+</dialog>
+
+<div id="toast" role="status"></div>
+<script src="portfolio.js"></script>
+</body>
+</html>
